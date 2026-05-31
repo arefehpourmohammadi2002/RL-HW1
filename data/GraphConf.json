@@ -1,0 +1,8 @@
+{
+    "n_graphs": 10,
+    "n_nodes":  [10, 10],
+    "dmd_range": [5, 10],
+    "cap_range": [6, 11],
+    "weight_range": [1, 9], 
+    "conn_prob": 23.2
+}
