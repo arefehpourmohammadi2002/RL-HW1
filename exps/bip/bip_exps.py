@@ -87,22 +87,13 @@ if __name__ == "__main__":
         compare_data.append(new_data_opt)
         compare_data.append(new_data_greedy)
     
-        print(match_sol_opt, obj_val_opt, is_feasible_opt)
-        print()
-        print(batch_sample_ids[i].node_adj,
-            batch_sample_ids[i].left_dmds, 
-            batch_sample_ids[i].right_caps, 
-            )
     df = pd.DataFrame(compare_data)
-    print(df)
-
 
     sns.set_theme(style="whitegrid")
     sns.barplot(x="category", y="value", data=df, estimator=np.mean, palette="mako")
     plt.savefig("comparison_plot.pdf", format="pdf")
     plt.close()
 
-    
     sns.set_theme(style="ticks")  
     sns.lineplot(
         x="nodes_number",

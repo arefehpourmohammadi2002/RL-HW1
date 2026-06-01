@@ -70,14 +70,10 @@ class BipMatchSolver:
             obj_val += sum(edge_weights[i_th_connected_clients,i])
 
         is_feasible = True
-        print('temp', temp)
-        print('edge_weights', edge_weights)
-        if left_all:
-            print("here")     
+        if left_all:    
             for i in range(temp.shape[0]):
                 if sum(temp[i,:]) >= 1:
                     is_feasible = False
-
 
         if not is_feasible:
             match_sol = np.zeros(match_sol.shape)
@@ -143,19 +139,3 @@ class BipMatchSolver:
 
         return match_sol, obj_val, is_feasible
 
-# node_adj = np.array([[1, 1, 0, 1, 0, 0, 1, 0, 0, 1],
-#  [1, 1, 0, 1, 0, 0, 0, 0, 0, 1],
-#  [1, 1, 0, 1, 1, 0, 0, 1, 1, 1],
-#  [1, 0, 0, 1, 1, 1, 0, 1, 1, 1],
-#  [0, 0, 0, 0, 1, 0, 1, 0, 0, 0]])
-
-# edge_weights = np.array([[6, 6, 0, 5, 0, 0, 5, 0, 0, 1],
-#  [5, 4, 0, 3, 0, 0, 0, 0, 0, 5],
-#  [8, 8, 0, 4, 3, 0, 0, 2, 3, 4],
-#  [6, 0, 0, 8, 5, 5, 0, 8, 2, 3],
-#  [0, 0, 0, 0, 3, 0, 3, 0, 0, 0]])
-
-# left_dmds = np.array([9, 6, 9, 6, 7])
-# right_caps = np.array([10, 10,  6,  9,  7,  9,  8,  8, 10,  9])
-# match_sol, obj_val, is_feasible = BipMatchSolver.solve_max_bip_match_opt(node_adj, edge_weights, left_dmds, right_caps, left_all=True)
-# print(match_sol, obj_val)
