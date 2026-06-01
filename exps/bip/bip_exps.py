@@ -10,6 +10,7 @@ from data.bip_graphset import BipGraphSet
 import argparse
 import numpy as np
 from pickle import load
+from yaml import unsafe_load
 import matplotlib.pyplot as plt
 
 
@@ -31,36 +32,39 @@ class MatchPlay:
         """
         super().__init__()
 
-        # Generate a graph dataset according to configuration file
         graph_creator = BipGraphSet(data_cfg_file)
-        self.file = graph_creator.generate_graph_set(ask_update, update_default)
+        self.dataset, self.index = graph_creator.generate_graph_set(ask_update, update_default)
 
-    def sample_data(self, n_samples=1):
+    def sample_data(self, n_samples=10):
         """ Randomly sample graphs from the dataset
         Args:
             n_samples (int): Number of required graph samples.
         Returns:
-            batch_sample_ids (list of int): IDs of sampled graphs.
+            batch_samples (list of int): IDs of sampled graphs.
         """
-        
         objects = []
-        with open(self.file, "rb") as openfile:
-            while True:
-                try:
-                    objects.append(load(openfile))
-                except EOFError:
-                    break
+        if self.index == 0:
+            with open(self.dataset[self.index], "rb") as openfile:
+                while True:
+                    try:
+                        objects.append(load(openfile))
+                    except EOFError:
+                        break
+
+        else:
+            with open("data/sets/graph.yaml", "r") as openfile:
+                objects = unsafe_load(openfile)
         
         indices = np.random.randint(0, len(objects), size=n_samples)
-        batch_sample_ids = [objects[i] for i in indices]
+        batch_samples = [objects[i] for i in indices]
 
-        return batch_sample_ids
+        return batch_samples
 
 
 # --------------------------------------------------- #
 if __name__ == "__main__":
     parser = argparse.ArgumentParser("Exp with bipartite graphs")
-    parser.add_argument("-n", "--n_samples", default=2, type=int, help="n_samples") 
+    parser.add_argument("-n", "--n_samples", default=5, type=int, help="n_samples") 
     parser.add_argument("-a", "--ask_update", action="store_true", help="ask_update")  
     parser.add_argument("-u", "--update_default", action="store_true", help="update_default")  
     args = parser.parse_args()
@@ -69,25 +73,53 @@ if __name__ == "__main__":
     match_play = MatchPlay("data/GraphConf.json", 
                    args.ask_update, args.update_default)
     batch_sample_ids = match_play.sample_data(args.n_samples)
-    
+
     compare_data = []
     for i in range(args.n_samples):
+        left_all=False
 
-        match_sol_opt, obj_val_opt, is_feasible_opt = batch_sample_ids[i].compute_opt_match_sol()
-        new_data = {'category': 'obj_val_opt', 'value': obj_val_opt}
+        match_sol_opt, obj_val_opt, is_feasible_opt = batch_sample_ids[i].compute_opt_match_sol(left_all)
+        new_data_opt = {'category': 'obj_val_opt', 'value': obj_val_opt, 'nodes_number': (match_sol_opt.shape[0] + match_sol_opt.shape[1])}
         
-        match_sol_greedy, obj_val_greedy, is_feasible_greedy = batch_sample_ids[i].compute_greedy_match_sol()
-        new_data1 = {'category': 'obj_val_greedy','value': obj_val_greedy}
+        match_sol_greedy, obj_val_greedy, is_feasible_greedy = batch_sample_ids[i].compute_greedy_match_sol(left_all)
+        new_data_greedy = {'category': 'obj_val_greedy','value': obj_val_greedy, 'nodes_number': (match_sol_opt.shape[0] + match_sol_opt.shape[1])}
 
-        compare_data.append(new_data)
-        compare_data.append(new_data1)
-
-    df = pd.DataFrame(compare_data)
-
-    sns.barplot(x='category', y='value', data= df, estimator=np.mean, palette="magma")
-    plt.savefig("comparison_plot.pdf", format="pdf")
-    plt.show()
+        compare_data.append(new_data_opt)
+        compare_data.append(new_data_greedy)
     
+        print(match_sol_opt, obj_val_opt, is_feasible_opt)
+        print()
+        print(batch_sample_ids[i].node_adj,
+            batch_sample_ids[i].left_dmds, 
+            batch_sample_ids[i].right_caps, 
+            )
+    df = pd.DataFrame(compare_data)
+    print(df)
+
+
+    sns.set_theme(style="whitegrid")
+    sns.barplot(x="category", y="value", data=df, estimator=np.mean, palette="mako")
+    plt.savefig("comparison_plot.pdf", format="pdf")
+    plt.close()
+
+    
+    sns.set_theme(style="ticks")  
+    sns.lineplot(
+        x="nodes_number",
+        y="value",
+        data=df,
+        hue="category",
+        marker="D",  
+        estimator=np.mean,
+        palette="crest",  
+    )
+    sns.despine()  
+    plt.savefig("node_plot.pdf", format="pdf")
+    plt.close()
+        
+
+
+
 
 
 

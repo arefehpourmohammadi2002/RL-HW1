@@ -28,15 +28,19 @@ class BipGraph:
             edge_weights (Numpy array of shape [n_left_dmds, n_right_caps]): Weight matrix for edges between left and right nodes.
         """
         super().__init__()
+
+        self.n_left_dmds = len(left_dmds)
+        self.n_right_caps = len(right_caps)
+        self.n_edges = sum(edge_weights[edge_weights == 1])
         self.graph_id = graph_id
-        # Initialize the graph with given args
         self.left_dmds = left_dmds
         self.right_caps = right_caps
         self.node_adj = node_adj
         self.edge_weights = edge_weights
+        self.opt_match = None
+        self.greedy_match = None
 
-    #@staticmethod
-    def get_edge_adj(node_adj):
+    def get_edge_adj(self):
         """ Obtain edge adjacency matrix from node adjacency matrix
         Args:
             node_adj (Numpy array of shape [n_left_dmds, n_right_caps]): Adjacency matrix between left and right nodes.
@@ -44,9 +48,9 @@ class BipGraph:
             edge_adj (Numpy array of shape [n_edges, n_edges]): Edge adjacency matrix for all n_edges
         """
         edges = []
-        for row in range(len(node_adj)):
-            for col in range(len(node_adj[0])):
-                if node_adj[row][col] == 1:
+        for row in range(len(self.node_adj)):
+            for col in range(len(self.node_adj[0])):
+                if self.node_adj[row][col] == 1:
                     edges.append({'left': row, 'right': col})
 
         n_edges = len(edges)
@@ -60,32 +64,34 @@ class BipGraph:
                     
         return edge_adj
 
-    #@staticmethod
-    def compute_opt_match_sol(self):
+    def compute_opt_match_sol(self, left_all=True):
         """ Compute optimal match solution that maximizes total weight
-        Args:
-            node_adj (Numpy array of shape [n_left_dmds, n_right_caps]): Adjacency matrix between left and right nodes.
-            edge_weights (Numpy array of shape [n_left_dmds, n_right_caps]): Weight matrix for edges between left and right nodes.
         Returns:
             opt_match (Numpy array of shape [n_left_dmds, n_right_caps]): Optimal match that maximizes total weight. 
+            obj_val: The total weight gained in the optimal match
+            is_feasible: if left_all is true, are the clients are connected to a server
         """
-        return BipMatchSolver.solve_max_bip_match_opt(
+        self.opt_match, obj_val, is_feasible = BipMatchSolver.solve_max_bip_match_opt(
             self.node_adj, 
             self.edge_weights, 
             self.left_dmds, 
             self.right_caps, 
-            left_all=False
+            left_all
         )
+
+        return self.opt_match, obj_val, is_feasible
         
-    #@staticmethod ask why
-    def compute_greedy_match_sol(self):
-        return BipMatchSolver.solve_max_bip_match_greedy(
+    def compute_greedy_match_sol(self, left_all):
+
+        self.greedy_match, obj_val, is_feasible = BipMatchSolver.solve_max_bip_match_greedy(
             self.node_adj, 
             self.edge_weights, 
             self.left_dmds, 
             self.right_caps, 
-            left_all=False
+            left_all
         )
+
+        return self.greedy_match, obj_val, is_feasible
         
 
 
