@@ -2,6 +2,8 @@ import numpy as np
 from scipy.optimize import milp
 from scipy import optimize
 import math
+import gurobipy as gp
+from gurobipy import GRB
 
 class BipMatchSolver:
     """
@@ -138,4 +140,48 @@ class BipMatchSolver:
             obj_val = obj_val * -1
 
         return match_sol, obj_val, is_feasible
+    
+    @staticmethod
+    def solve_max_bip_match_gurobi(node_adj, edge_weights, left_dmds, right_caps, left_all=True):
 
+        with gp.Env() as env, gp.Model("MILP_Solver", env=env) as gurobi_model:
+
+            x = gurobi_model.addMVar(shape=node_adj.shape, vtype=GRB.BINARY, name="x")
+
+            gurobi_model.addConstr(left_dmds @ x <= right_caps, name="no_more_than_capacities")
+
+            gurobi_model.addConstr(x <= node_adj, name="0_<=_x_ij_<=_l_ij")
+
+            if left_all:
+                gurobi_model.addConstr(x.sum(axis=1) == 1, name="exactly_1_assignment")
+            else:
+                gurobi_model.addConstr(x.sum(axis=1) <= 1, name="no_more_than_one_assignment")
+
+
+            gurobi_model.setObjective((edge_weights * x).sum(), GRB.MAXIMIZE)
+
+            gurobi_model.optimize()
+
+            is_feasible = False
+            match_sol = np.zeros(shape=node_adj.shape)
+            obj_val = 0
+
+            if gurobi_model.Status == GRB.OPTIMAL:
+                is_feasible = True
+                match_sol = x.X
+                obj_val = gurobi_model.ObjVal
+
+
+            if gurobi_model.Status == GRB.OPTIMAL:
+                print("\n--- Optimization Successful! ---")
+                print(f"Optimal Total Profit: {gurobi_model.ObjVal}")
+                print("Optimal Decision Matrix (x):")
+                print(x.X) # .X retrieves the solved values as a NumPy array
+            elif gurobi_model.Status == GRB.INFEASIBLE:
+                print("\n[Error] The model is infeasible! Your constraints contradict each other.")
+            else:
+                print(f"\nOptimization ended with status: {gurobi_model.Status}")
+        return match_sol, obj_val, is_feasible
+
+
+        

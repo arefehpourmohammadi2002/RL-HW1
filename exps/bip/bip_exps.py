@@ -80,29 +80,36 @@ if __name__ == "__main__":
 
         match_sol_opt, obj_val_opt, is_feasible_opt = batch_sample_ids[i].compute_opt_match_sol(left_all)
         new_data_opt = {'category': 'obj_val_opt', 'value': obj_val_opt, 'nodes_number': (match_sol_opt.shape[0] + match_sol_opt.shape[1])}
+
+        match_sol_gurobi, obj_val_gurobi, is_feasible_gurobi = batch_sample_ids[i].solve_max_bip_match_gurobi(left_all)
+        new_data_gurobi = {'category': 'obj_val_gurobi', 'value': obj_val_gurobi, 'nodes_number': (match_sol_gurobi.shape[0] + match_sol_gurobi.shape[1])}
         
         match_sol_greedy, obj_val_greedy, is_feasible_greedy = batch_sample_ids[i].compute_greedy_match_sol(left_all)
-        new_data_greedy = {'category': 'obj_val_greedy','value': obj_val_greedy, 'nodes_number': (match_sol_opt.shape[0] + match_sol_opt.shape[1])}
+        new_data_greedy = {'category': 'obj_val_greedy', 'value': obj_val_greedy, 'nodes_number': (match_sol_greedy.shape[0] + match_sol_greedy.shape[1])}
 
         compare_data.append(new_data_opt)
+        compare_data.append(new_data_gurobi)
         compare_data.append(new_data_greedy)
     
     df = pd.DataFrame(compare_data)
-
+    print(df)
     sns.set_theme(style="whitegrid")
     sns.barplot(x="category", y="value", data=df, estimator=np.mean, palette="mako")
     plt.savefig("comparison_plot.pdf", format="pdf")
     plt.close()
 
     sns.set_theme(style="ticks")  
-    sns.lineplot(
+    sns.pointplot(
         x="nodes_number",
         y="value",
         data=df,
         hue="category",
-        marker="D",  
+        dodge=0.09,               
+        linestyles=["-", "-.", "-"], 
+        markers=["D", "o", "s"], 
         estimator=np.mean,
-        palette="crest",  
+        palette="crest",
+        errorbar=None,          
     )
     sns.despine()  
     plt.savefig("node_plot.pdf", format="pdf")

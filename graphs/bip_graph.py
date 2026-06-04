@@ -38,6 +38,7 @@ class BipGraph:
         self.node_adj = node_adj
         self.edge_weights = edge_weights
         self.opt_match = None
+        self.gurobi_match = None
         self.greedy_match = None
 
     def get_edge_adj(self):
@@ -92,6 +93,18 @@ class BipGraph:
         )
 
         return self.greedy_match, obj_val, is_feasible
+    
+    def solve_max_bip_match_gurobi(self, left_all):
+
+        self.gurobi_match, obj_val, is_feasible = BipMatchSolver.solve_max_bip_match_gurobi(
+            self.node_adj, 
+            self.edge_weights, 
+            self.left_dmds, 
+            self.right_caps, 
+            left_all
+        )
+
+        return self.gurobi_match, obj_val, is_feasible
         
 
 

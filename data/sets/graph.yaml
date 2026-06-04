@@ -9,8 +9,8 @@
     state: !!python/tuple
     - 1
     - !!python/tuple
-      - 5
-      - 8
+      - 10
+      - 13
     - &id002 !!python/object/apply:numpy.dtype
       args:
       - f8
@@ -27,14 +27,28 @@
       - 0
     - false
     - !!binary |
-      AAAAAAAA8D8AAAAAAAAAAAAAAAAAABBAAAAAAAAAAEAAAAAAAAAAAAAAAAAAABRAAAAAAAAAAAAA
-      AAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAADwPwAAAAAAABRAAAAAAAAAFEAAAAAAAAAAAAAA
-      AAAAAAAAAAAAAAAAHEAAAAAAAAAgQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUQAAAAAAAAAAAAAAA
-      AAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIEAAAAAA
-      AAAAAAAAAAAAAAAAAAAAAAAACEAAAAAAAAAQQAAAAAAAABRAAAAAAAAACEAAAAAAAAAIQAAAAAAA
-      APA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
-  graph_id: 45157
+      AAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAAAAAAChAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAsQAAAAAAAACJAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAACJAAAAAAAAAAAAAAAAAAAAiQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAqQAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQQAAAAAAAAChAAAAAAAAAEEAAAAAA
+      AAAmQAAAAAAAAAAAAAAAAAAALEAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAYQAAAAAAAABhAAAAAAAAAGEAAAAAAAAAUQAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAJEAAAAAAAAAYQAAAAAAAACBAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAKkAAAAAAAAAAAAAAAAAAACJAAAAAAAAAAAAAAAAAAAAmQAAAAAAAAAAA
+      AAAAAAAALEAAAAAAAAAkQAAAAAAAAAAAAAAAAAAAJEAAAAAAAAAcQAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAqQAAAAAAAACRAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIkAAAAAAAAAAAAAA
+      AAAAABRAAAAAAAAAFEAAAAAAAAAAAAAAAAAAACJAAAAAAAAAIEAAAAAAAAAAAAAAAAAAABRAAAAA
+      AAAAAAAAAAAAAAAQQAAAAAAAABhAAAAAAAAAAAAAAAAAAAAIQAAAAAAAAAAAAAAAAAAAGEAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAHEAAAAAAAAAAAAAAAAAAAChAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAGEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiQAAAAAAAAChAAAAAAAAA
+      AEAAAAAAAAAAAAAAAAAAACBAAAAAAAAAJkAAAAAAAAAAAAAAAAAAACpAAAAAAAAAKkAAAAAAAAAk
+      QAAAAAAAAChAAAAAAAAAAAAAAAAAAAAQQAAAAAAAABhAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAHEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAKkAA
+      AAAAAAAAQAAAAAAAABxAAAAAAAAAAAAAAAAAAAAkQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAA=
+  graph_id: 60854
   greedy_match: null
+  gurobi_match: null
   left_dmds: !!python/object/apply:numpy._core.multiarray._reconstruct
     args:
     - *id001
@@ -45,7 +59,7 @@
     state: !!python/tuple
     - 1
     - !!python/tuple
-      - 5
+      - 10
     - &id003 !!python/object/apply:numpy.dtype
       args:
       - i8
@@ -62,13 +76,11 @@
       - 0
     - false
     - !!binary |
-      BwAAAAAAAAAIAAAAAAAAAAcAAAAAAAAABQAAAAAAAAAFAAAAAAAAAA==
-  n_edges: !!python/object/apply:numpy._core.multiarray.scalar
-  - *id002
-  - !!binary |
-    AAAAAAAAEEA=
-  n_left_dmds: 5
-  n_right_caps: 8
+      RwAAAAAAAAAdAAAAAAAAAAEAAAAAAAAAKgAAAAAAAAAqAAAAAAAAABoAAAAAAAAAQgAAAAAAAAAz
+      AAAAAAAAAB0AAAAAAAAANQAAAAAAAAA=
+  n_edges: 0
+  n_left_dmds: 10
+  n_right_caps: 13
   node_adj: !!python/object/apply:numpy._core.multiarray._reconstruct
     args:
     - *id001
@@ -79,98 +91,30 @@
     state: !!python/tuple
     - 1
     - !!python/tuple
-      - 5
-      - 8
+      - 10
+      - 13
     - *id002
     - false
     - !!binary |
-      AAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAA
-      AAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAA
-      AAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAA
-      AAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAA
-      AAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAA
-      APA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
-  opt_match: null
-  right_caps: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 8
-    - *id003
-    - false
-    - !!binary |
-      CQAAAAAAAAAHAAAAAAAAAAcAAAAAAAAACAAAAAAAAAAJAAAAAAAAAAkAAAAAAAAABwAAAAAAAAAH
-      AAAAAAAAAA==
-- !!python/object:graphs.bip_graph.BipGraph
-  edge_weights: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 5
-      - 7
-    - *id002
-    - false
-    - !!binary |
-      AAAAAAAA8D8AAAAAAAAAQAAAAAAAAAAAAAAAAAAAHEAAAAAAAAAQQAAAAAAAAAAAAAAAAAAAAAAA
-      AAAAAAAAQAAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQQAAA
-      AAAAABBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAQAAAAAAAABxAAAAA
-      AAAACEAAAAAAAAAAAAAAAAAAACBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-      AAAUQAAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAAAAAACBAAAAAAAAACEAAAAAAAAAcQA==
-  graph_id: 58883
-  greedy_match: null
-  left_dmds: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 5
-    - *id003
-    - false
-    - !!binary |
-      BwAAAAAAAAAJAAAAAAAAAAkAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA==
-  n_edges: !!python/object/apply:numpy._core.multiarray.scalar
-  - *id002
-  - !!binary |
-    AAAAAAAA8D8=
-  n_left_dmds: 5
-  n_right_caps: 7
-  node_adj: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 5
-      - 7
-    - *id002
-    - false
-    - !!binary |
+      AAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAA
+      AADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAAAA
       AAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAA
-      AAAAAADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAA
-      AAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAA
-      AAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-      AADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPw==
+      AAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAA
+      AAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAA
+      AAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAA8D8AAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAA
+      8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAADw
+      PwAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8A
+      AAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAA=
   opt_match: null
   right_caps: !!python/object/apply:numpy._core.multiarray._reconstruct
     args:
@@ -182,11 +126,12 @@
     state: !!python/tuple
     - 1
     - !!python/tuple
-      - 7
+      - 13
     - *id003
     - false
     - !!binary |
-      CgAAAAAAAAAGAAAAAAAAAAoAAAAAAAAACgAAAAAAAAAKAAAAAAAAAAoAAAAAAAAACQAAAAAAAAA=
+      FQAAAAAAAAASAAAAAAAAABcAAAAAAAAAEgAAAAAAAAASAAAAAAAAABYAAAAAAAAAFwAAAAAAAAAX
+      AAAAAAAAABMAAAAAAAAAEwAAAAAAAAAVAAAAAAAAABcAAAAAAAAAFAAAAAAAAAA=
 - !!python/object:graphs.bip_graph.BipGraph
   edge_weights: !!python/object/apply:numpy._core.multiarray._reconstruct
     args:
@@ -198,17 +143,31 @@
     state: !!python/tuple
     - 1
     - !!python/tuple
-      - 4
-      - 6
+      - 10
+      - 12
     - *id002
     - false
     - !!binary |
-      AAAAAAAAAAAAAAAAAAAAQAAAAAAAABBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAAAEAA
-      AAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-      AAAAAAAAAAAAAAAACEAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUQAAAAAAAAAhAAAAA
-      AAAAAAAAAAAAAAAAAAAAAAAAABRA
-  graph_id: 39297
+      AAAAAAAAJkAAAAAAAAAiQAAAAAAAACxAAAAAAAAAAAAAAAAAAAAIQAAAAAAAABhAAAAAAAAAHEAA
+      AAAAAAAQQAAAAAAAABBAAAAAAAAAAAAAAAAAAAAQQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAACxAAAAAAAAAKEAAAAAAAAAAAAAAAAAAABBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAALEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAKEAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAChAAAAAAAAA
+      EEAAAAAAAAAqQAAAAAAAAAAAAAAAAAAACEAAAAAAAAAAQAAAAAAAAAAAAAAAAAAALEAAAAAAAAAo
+      QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAqQAAAAAAAACpAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABA
+      AAAAAAAACEAAAAAAAAAIQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACJAAAAAAAAAGEAA
+      AAAAAAAmQAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABxAAAAA
+      AAAAIkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKkAAAAAAAAAiQAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAChAAAAAAAAALEAAAAAAAAAsQAAAAAAA
+      ACBAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACZAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAACZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACEAAAAAAAAAA
+      AAAAAAAAAChAAAAAAAAAAAAAAAAAAAAqQAAAAAAAACJAAAAAAAAAAAAAAAAAAAAsQAAAAAAAAAhA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAmQAAAAAAAACxA
+  graph_id: 46990
   greedy_match: null
+  gurobi_match: null
   left_dmds: !!python/object/apply:numpy._core.multiarray._reconstruct
     args:
     - *id001
@@ -219,389 +178,15 @@
     state: !!python/tuple
     - 1
     - !!python/tuple
-      - 4
+      - 10
     - *id003
     - false
     - !!binary |
-      BgAAAAAAAAAJAAAAAAAAAAUAAAAAAAAACQAAAAAAAAA=
-  n_edges: !!python/object/apply:numpy._core.multiarray.scalar
-  - *id002
-  - !!binary |
-    AAAAAAAAAEA=
-  n_left_dmds: 4
-  n_right_caps: 6
-  node_adj: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 4
-      - 6
-    - *id002
-    - false
-    - !!binary |
-      AAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8A
-      AAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-      AAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAA
-      AAAAAAAAAAAAAAAAAAAAAAAAAPA/
-  opt_match: null
-  right_caps: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 6
-    - *id003
-    - false
-    - !!binary |
-      CQAAAAAAAAAJAAAAAAAAAAcAAAAAAAAACAAAAAAAAAAHAAAAAAAAAAkAAAAAAAAA
-- !!python/object:graphs.bip_graph.BipGraph
-  edge_weights: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 4
-      - 6
-    - *id002
-    - false
-    - !!binary |
-      AAAAAAAAFEAAAAAAAAAIQAAAAAAAAAAAAAAAAAAAIEAAAAAAAAAYQAAAAAAAAAAAAAAAAAAAGEAA
-      AAAAAAAYQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-      AAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAAAAAABRAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAA
-      AAAAAAAAAAAAAAAAAAAAAAAAABhA
-  graph_id: 66051
-  greedy_match: null
-  left_dmds: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 4
-    - *id003
-    - false
-    - !!binary |
-      BgAAAAAAAAAFAAAAAAAAAAYAAAAAAAAABQAAAAAAAAA=
-  n_edges: !!python/object/apply:numpy._core.multiarray.scalar
-  - *id002
-  - !!binary |
-    AAAAAAAAAEA=
-  n_left_dmds: 4
-  n_right_caps: 6
-  node_adj: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 4
-      - 6
-    - *id002
-    - false
-    - !!binary |
-      AAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAA8D8A
-      AAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-      AAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAA
-      AAAAAAAAAAAAAAAAAAAAAAAAAPA/
-  opt_match: null
-  right_caps: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 6
-    - *id003
-    - false
-    - !!binary |
-      CAAAAAAAAAAKAAAAAAAAAAkAAAAAAAAABgAAAAAAAAAIAAAAAAAAAAgAAAAAAAAA
-- !!python/object:graphs.bip_graph.BipGraph
-  edge_weights: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 4
-      - 5
-    - *id002
-    - false
-    - !!binary |
-      AAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAACEAAAAAAAAAIQAAAAAAAABRAAAAAAAAAGEAA
-      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgQAAAAAAAAAAAAAAAAAAAIEAAAAAAAADwPwAA
-      AAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAABRAAAAAAAAAFEAAAAAAAAAYQA==
-  graph_id: 90647
-  greedy_match: null
-  left_dmds: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 4
-    - *id003
-    - false
-    - !!binary |
-      CQAAAAAAAAAHAAAAAAAAAAYAAAAAAAAABwAAAAAAAAA=
-  n_edges: !!python/object/apply:numpy._core.multiarray.scalar
-  - *id002
-  - !!binary |
-    AAAAAAAA8D8=
-  n_left_dmds: 4
-  n_right_caps: 5
-  node_adj: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 4
-      - 5
-    - *id002
-    - false
-    - !!binary |
-      AAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8A
-      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAA
-      AAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPw==
-  opt_match: null
-  right_caps: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 5
-    - *id003
-    - false
-    - !!binary |
-      CgAAAAAAAAAJAAAAAAAAAAkAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA==
-- !!python/object:graphs.bip_graph.BipGraph
-  edge_weights: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 3
-      - 3
-    - *id002
-    - false
-    - !!binary |
-      AAAAAAAAAAAAAAAAAAAUQAAAAAAAAAAAAAAAAAAAFEAAAAAAAADwPwAAAAAAAAAAAAAAAAAAIEAA
-      AAAAAADwPwAAAAAAAAAA
-  graph_id: 33598
-  greedy_match: null
-  left_dmds: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 3
-    - *id003
-    - false
-    - !!binary |
-      CQAAAAAAAAAFAAAAAAAAAAkAAAAAAAAA
-  n_edges: !!python/object/apply:numpy._core.multiarray.scalar
-  - *id002
-  - !!binary |
-    AAAAAAAAAEA=
-  n_left_dmds: 3
-  n_right_caps: 3
-  node_adj: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 3
-      - 3
-    - *id002
-    - false
-    - !!binary |
-      AAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAA8D8A
-      AAAAAADwPwAAAAAAAAAA
-  opt_match: null
-  right_caps: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 3
-    - *id003
-    - false
-    - !!binary |
-      CQAAAAAAAAAHAAAAAAAAAAYAAAAAAAAA
-- !!python/object:graphs.bip_graph.BipGraph
-  edge_weights: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 3
-      - 2
-    - *id002
-    - false
-    - !!binary |
-      AAAAAAAAAAAAAAAAAAAYQAAAAAAAABBAAAAAAAAA8D8AAAAAAAAgQAAAAAAAAPA/
-  graph_id: 35822
-  greedy_match: null
-  left_dmds: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 3
-    - *id003
-    - false
-    - !!binary |
-      BQAAAAAAAAAJAAAAAAAAAAgAAAAAAAAA
-  n_edges: !!python/object/apply:numpy._core.multiarray.scalar
-  - *id002
-  - !!binary |
-    AAAAAAAAAEA=
-  n_left_dmds: 3
-  n_right_caps: 2
-  node_adj: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 3
-      - 2
-    - *id002
-    - false
-    - !!binary |
-      AAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/
-  opt_match: null
-  right_caps: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 2
-    - *id003
-    - false
-    - !!binary |
-      CAAAAAAAAAAKAAAAAAAAAA==
-- !!python/object:graphs.bip_graph.BipGraph
-  edge_weights: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 2
-      - 1
-    - *id002
-    - false
-    - !!binary |
-      AAAAAAAAIEAAAAAAAAAAAA==
-  graph_id: 90176
-  greedy_match: null
-  left_dmds: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 2
-    - *id003
-    - false
-    - !!binary |
-      BwAAAAAAAAAJAAAAAAAAAA==
+      FQAAAAAAAAAXAAAAAAAAAAkAAAAAAAAAGQAAAAAAAAAmAAAAAAAAABwAAAAAAAAAAwAAAAAAAAAd
+      AAAAAAAAADkAAAAAAAAAOQAAAAAAAAA=
   n_edges: 0
-  n_left_dmds: 2
-  n_right_caps: 1
+  n_left_dmds: 10
+  n_right_caps: 12
   node_adj: !!python/object/apply:numpy._core.multiarray._reconstruct
     args:
     - *id001
@@ -612,12 +197,28 @@
     state: !!python/tuple
     - 1
     - !!python/tuple
-      - 2
-      - 1
+      - 10
+      - 12
     - *id002
     - false
     - !!binary |
-      AAAAAAAA8D8AAAAAAAAAAA==
+      AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8A
+      AAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAA
+      8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAADw
+      PwAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/
+      AAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8A
+      AAAAAADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAA
+      AAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAA
+      APA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAAAA
+      AAAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/
   opt_match: null
   right_caps: !!python/object/apply:numpy._core.multiarray._reconstruct
     args:
@@ -629,11 +230,12 @@
     state: !!python/tuple
     - 1
     - !!python/tuple
-      - 1
+      - 12
     - *id003
     - false
     - !!binary |
-      CQAAAAAAAAA=
+      EgAAAAAAAAAUAAAAAAAAABMAAAAAAAAAEwAAAAAAAAAVAAAAAAAAABcAAAAAAAAAFQAAAAAAAAAV
+      AAAAAAAAABMAAAAAAAAAFgAAAAAAAAAWAAAAAAAAABcAAAAAAAAA
 - !!python/object:graphs.bip_graph.BipGraph
   edge_weights: !!python/object/apply:numpy._core.multiarray._reconstruct
     args:
@@ -645,14 +247,30 @@
     state: !!python/tuple
     - 1
     - !!python/tuple
-      - 2
-      - 1
+      - 10
+      - 11
     - *id002
     - false
     - !!binary |
-      AAAAAAAA8D8AAAAAAAAAAA==
-  graph_id: 81469
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAABhAAAAAAAAAAAAAAAAAAAAQQAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAhAAAAAAAAAAAAAAAAAAAAYQAAAAAAAAChAAAAAAAAAAAAAAAAAAAAgQAAA
+      AAAAAAAAAAAAAAAAIEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAoQAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAmQAAAAAAAACxAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBAAAAAAAAAAAAAAAAAAAAoQAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACEAAAAAAAAAcQAAAAAAAACBAAAAAAAAA
+      IkAAAAAAAAAkQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABxAAAAAAAAAJEAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAAAAAABxA
+      AAAAAAAAEEAAAAAAAAAAAAAAAAAAABhAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAsQAAAAAAAABhAAAAAAAAAEEAAAAAAAAAsQAAA
+      AAAAAAAAAAAAAAAAFEAAAAAAAAAIQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACRAAAAA
+      AAAAJEAAAAAAAAAIQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQQAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAKkAAAAAAAAAAAAAAAAAAABBAAAAAAAAAJkAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAACEAAAAAAAAAAAAAAAAAAABxAAAAAAAAAAAAAAAAAAAAUQAAAAAAAACJAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACEAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAALEAAAAAAAAAAAA==
+  graph_id: 52905
   greedy_match: null
+  gurobi_match: null
   left_dmds: !!python/object/apply:numpy._core.multiarray._reconstruct
     args:
     - *id001
@@ -663,86 +281,15 @@
     state: !!python/tuple
     - 1
     - !!python/tuple
-      - 2
+      - 10
     - *id003
     - false
     - !!binary |
-      BgAAAAAAAAAJAAAAAAAAAA==
-  n_edges: !!python/object/apply:numpy._core.multiarray.scalar
-  - *id002
-  - !!binary |
-    AAAAAAAA8D8=
-  n_left_dmds: 2
-  n_right_caps: 1
-  node_adj: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 2
-      - 1
-    - *id002
-    - false
-    - !!binary |
-      AAAAAAAA8D8AAAAAAAAAAA==
-  opt_match: null
-  right_caps: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 1
-    - *id003
-    - false
-    - !!binary |
-      CQAAAAAAAAA=
-- !!python/object:graphs.bip_graph.BipGraph
-  edge_weights: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 2
-      - 1
-    - *id002
-    - false
-    - !!binary |
-      AAAAAAAAAAAAAAAAAAAcQA==
-  graph_id: 82558
-  greedy_match: null
-  left_dmds: !!python/object/apply:numpy._core.multiarray._reconstruct
-    args:
-    - *id001
-    - !!python/tuple
-      - 0
-    - !!binary |
-      Yg==
-    state: !!python/tuple
-    - 1
-    - !!python/tuple
-      - 2
-    - *id003
-    - false
-    - !!binary |
-      CAAAAAAAAAAHAAAAAAAAAA==
+      IAAAAAAAAAAVAAAAAAAAABYAAAAAAAAADAAAAAAAAAAvAAAAAAAAACEAAAAAAAAARAAAAAAAAAA2
+      AAAAAAAAACQAAAAAAAAAMgAAAAAAAAA=
   n_edges: 0
-  n_left_dmds: 2
-  n_right_caps: 1
+  n_left_dmds: 10
+  n_right_caps: 11
   node_adj: !!python/object/apply:numpy._core.multiarray._reconstruct
     args:
     - *id001
@@ -753,12 +300,27 @@
     state: !!python/tuple
     - 1
     - !!python/tuple
-      - 2
-      - 1
+      - 10
+      - 11
     - *id002
     - false
     - !!binary |
-      AAAAAAAAAAAAAAAAAADwPw==
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAA
+      AAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA
+      8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/
+      AAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAA
+      AAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAA
+      AAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAA8D8AAAAAAAAAAA==
   opt_match: null
   right_caps: !!python/object/apply:numpy._core.multiarray._reconstruct
     args:
@@ -770,8 +332,385 @@
     state: !!python/tuple
     - 1
     - !!python/tuple
-      - 1
+      - 11
     - *id003
     - false
     - !!binary |
-      CgAAAAAAAAA=
+      EgAAAAAAAAAWAAAAAAAAABQAAAAAAAAAFwAAAAAAAAAVAAAAAAAAABMAAAAAAAAAFAAAAAAAAAAT
+      AAAAAAAAABMAAAAAAAAAFgAAAAAAAAAWAAAAAAAAAA==
+- !!python/object:graphs.bip_graph.BipGraph
+  edge_weights: !!python/object/apply:numpy._core.multiarray._reconstruct
+    args:
+    - *id001
+    - !!python/tuple
+      - 0
+    - !!binary |
+      Yg==
+    state: !!python/tuple
+    - 1
+    - !!python/tuple
+      - 9
+      - 10
+    - *id002
+    - false
+    - !!binary |
+      AAAAAAAAAAAAAAAAAAAIQAAAAAAAACJAAAAAAAAAFEAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAABBAAAAAAAAAAEAAAAAAAAAAAAAAAAAAACRAAAAAAAAAKEAAAAAAAAAcQAAA
+      AAAAAChAAAAAAAAAJEAAAAAAAAAIQAAAAAAAACxAAAAAAAAAAAAAAAAAAAAmQAAAAAAAAAAAAAAA
+      AAAAJkAAAAAAAAAQQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcQAAAAAAAACZAAAAAAAAAAAAAAAAA
+      AAAoQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACBAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AABAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAqQAAAAAAAAAAAAAAAAAAA
+      LEAAAAAAAAAkQAAAAAAAACZAAAAAAAAAAAAAAAAAAAAgQAAAAAAAACxAAAAAAAAAGEAAAAAAAAAg
+      QAAAAAAAAAAAAAAAAAAAKEAAAAAAAAAoQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAmQAAAAAAAACZA
+      AAAAAAAALEAAAAAAAAAkQAAAAAAAABhAAAAAAAAAJkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKEAA
+      AAAAAAAmQAAAAAAAACRAAAAAAAAAGEAAAAAAAAAqQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAmQAAA
+      AAAAACpAAAAAAAAAJkAAAAAAAAAiQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUQAAAAAAAACZAAAAA
+      AAAAEEAAAAAAAAAAAAAAAAAAACJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABRAAAAAAAAAKEAAAAAA
+      AAAAQAAAAAAAAAAAAAAAAAAAGEAAAAAAAAAIQAAAAAAAABRA
+  graph_id: 8422
+  greedy_match: null
+  gurobi_match: null
+  left_dmds: !!python/object/apply:numpy._core.multiarray._reconstruct
+    args:
+    - *id001
+    - !!python/tuple
+      - 0
+    - !!binary |
+      Yg==
+    state: !!python/tuple
+    - 1
+    - !!python/tuple
+      - 9
+    - *id003
+    - false
+    - !!binary |
+      PAAAAAAAAABEAAAAAAAAADQAAAAAAAAADAAAAAAAAABFAAAAAAAAAB8AAAAAAAAAAwAAAAAAAAAL
+      AAAAAAAAACQAAAAAAAAA
+  n_edges: 0
+  n_left_dmds: 9
+  n_right_caps: 10
+  node_adj: !!python/object/apply:numpy._core.multiarray._reconstruct
+    args:
+    - *id001
+    - !!python/tuple
+      - 0
+    - !!binary |
+      Yg==
+    state: !!python/tuple
+    - 1
+    - !!python/tuple
+      - 9
+      - 10
+    - *id002
+    - false
+    - !!binary |
+      AAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAA
+      AAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAA
+      AAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAA
+      AADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      APA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAA
+      8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADw
+      PwAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/
+      AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8A
+      AAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAA
+      AAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAA
+      AAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAA
+      AADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/
+  opt_match: null
+  right_caps: !!python/object/apply:numpy._core.multiarray._reconstruct
+    args:
+    - *id001
+    - !!python/tuple
+      - 0
+    - !!binary |
+      Yg==
+    state: !!python/tuple
+    - 1
+    - !!python/tuple
+      - 10
+    - *id003
+    - false
+    - !!binary |
+      FQAAAAAAAAAXAAAAAAAAABMAAAAAAAAAFgAAAAAAAAAUAAAAAAAAABMAAAAAAAAAEgAAAAAAAAAV
+      AAAAAAAAABYAAAAAAAAAFAAAAAAAAAA=
+- !!python/object:graphs.bip_graph.BipGraph
+  edge_weights: !!python/object/apply:numpy._core.multiarray._reconstruct
+    args:
+    - *id001
+    - !!python/tuple
+      - 0
+    - !!binary |
+      Yg==
+    state: !!python/tuple
+    - 1
+    - !!python/tuple
+      - 9
+      - 9
+    - *id002
+    - false
+    - !!binary |
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAACRAAAAAAAAAAAAAAAAAAAAiQAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAACJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiQAAA
+      AAAAAChAAAAAAAAAJkAAAAAAAAAQQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABxAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcQAAAAAAAAAhAAAAAAAAAAAAAAAAA
+      AAAkQAAAAAAAAAAAAAAAAAAAJkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAoQAAAAAAA
+      AABAAAAAAAAAIkAAAAAAAAAAAAAAAAAAACZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABxAAAAAAAAA
+      AAAAAAAAAAAQQAAAAAAAAAhAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAq
+      QAAAAAAAABxAAAAAAAAAIkAAAAAAAAAAAAAAAAAAACZAAAAAAAAAIkAAAAAAAAAkQAAAAAAAACxA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAACpAAAAAAAAAJEAAAAAAAAAAAAAAAAAAABBAAAAAAAAAJkAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAFEAAAAAAAAAqQAAAAAAAAABAAAAAAAAAJEAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAiQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACxAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+  graph_id: 54093
+  greedy_match: null
+  gurobi_match: null
+  left_dmds: !!python/object/apply:numpy._core.multiarray._reconstruct
+    args:
+    - *id001
+    - !!python/tuple
+      - 0
+    - !!binary |
+      Yg==
+    state: !!python/tuple
+    - 1
+    - !!python/tuple
+      - 9
+    - *id003
+    - false
+    - !!binary |
+      QgAAAAAAAAAJAAAAAAAAAA4AAAAAAAAAPwAAAAAAAAAkAAAAAAAAAAwAAAAAAAAAJwAAAAAAAABC
+      AAAAAAAAADIAAAAAAAAA
+  n_edges: 0
+  n_left_dmds: 9
+  n_right_caps: 9
+  node_adj: !!python/object/apply:numpy._core.multiarray._reconstruct
+    args:
+    - *id001
+    - !!python/tuple
+      - 0
+    - !!binary |
+      Yg==
+    state: !!python/tuple
+    - 1
+    - !!python/tuple
+      - 9
+      - 9
+    - *id002
+    - false
+    - !!binary |
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAA
+      AAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAA
+      AADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAA
+      APA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAA
+      AAAAAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADw
+      PwAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8A
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAA
+  opt_match: null
+  right_caps: !!python/object/apply:numpy._core.multiarray._reconstruct
+    args:
+    - *id001
+    - !!python/tuple
+      - 0
+    - !!binary |
+      Yg==
+    state: !!python/tuple
+    - 1
+    - !!python/tuple
+      - 9
+    - *id003
+    - false
+    - !!binary |
+      EgAAAAAAAAAVAAAAAAAAABYAAAAAAAAAFQAAAAAAAAAVAAAAAAAAABMAAAAAAAAAFgAAAAAAAAAS
+      AAAAAAAAABIAAAAAAAAA
+- !!python/object:graphs.bip_graph.BipGraph
+  edge_weights: !!python/object/apply:numpy._core.multiarray._reconstruct
+    args:
+    - *id001
+    - !!python/tuple
+      - 0
+    - !!binary |
+      Yg==
+    state: !!python/tuple
+    - 1
+    - !!python/tuple
+      - 9
+      - 9
+    - *id002
+    - false
+    - !!binary |
+      AAAAAAAAKkAAAAAAAAAAAAAAAAAAABRAAAAAAAAAIEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACEAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAABBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACZAAAAAAAAAIkAAAAAAAAAsQAAAAAAAAAAAAAAA
+      AAAAEEAAAAAAAAAAQAAAAAAAABhAAAAAAAAAAAAAAAAAAAAUQAAAAAAAAAhAAAAAAAAAAAAAAAAA
+      AAAmQAAAAAAAAChAAAAAAAAAJkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAJEAAAAAAAAAAAAAAAAAAACZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAgQAAAAAAAACpAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKEAAAAAAAAAA
+      QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACRAAAAAAAAAAAAAAAAAAAAIQAAAAAAAACpA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAsQAAAAAAAACRAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABxAAAAAAAAAGEAAAAAAAAAAAAAA
+      AAAAACpAAAAAAAAAAAAAAAAAAAAqQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcQAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAYQAAAAAAAABBA
+  graph_id: 68930
+  greedy_match: null
+  gurobi_match: null
+  left_dmds: !!python/object/apply:numpy._core.multiarray._reconstruct
+    args:
+    - *id001
+    - !!python/tuple
+      - 0
+    - !!binary |
+      Yg==
+    state: !!python/tuple
+    - 1
+    - !!python/tuple
+      - 9
+    - *id003
+    - false
+    - !!binary |
+      KAAAAAAAAAAeAAAAAAAAACcAAAAAAAAAAQAAAAAAAAA8AAAAAAAAAA0AAAAAAAAAOQAAAAAAAAAE
+      AAAAAAAAAAsAAAAAAAAA
+  n_edges: 0
+  n_left_dmds: 9
+  n_right_caps: 9
+  node_adj: !!python/object/apply:numpy._core.multiarray._reconstruct
+    args:
+    - *id001
+    - !!python/tuple
+      - 0
+    - !!binary |
+      Yg==
+    state: !!python/tuple
+    - 1
+    - !!python/tuple
+      - 9
+      - 9
+    - *id002
+    - false
+    - !!binary |
+      AAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8A
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAA
+      AAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAA
+      AADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAADw
+      PwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAADwPwAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAA
+      AAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAADwPwAAAAAAAPA/
+  opt_match: null
+  right_caps: !!python/object/apply:numpy._core.multiarray._reconstruct
+    args:
+    - *id001
+    - !!python/tuple
+      - 0
+    - !!binary |
+      Yg==
+    state: !!python/tuple
+    - 1
+    - !!python/tuple
+      - 9
+    - *id003
+    - false
+    - !!binary |
+      EgAAAAAAAAAWAAAAAAAAABIAAAAAAAAAFgAAAAAAAAASAAAAAAAAABYAAAAAAAAAFwAAAAAAAAAS
+      AAAAAAAAABIAAAAAAAAA
+- !!python/object:graphs.bip_graph.BipGraph
+  edge_weights: !!python/object/apply:numpy._core.multiarray._reconstruct
+    args:
+    - *id001
+    - !!python/tuple
+      - 0
+    - !!binary |
+      Yg==
+    state: !!python/tuple
+    - 1
+    - !!python/tuple
+      - 8
+      - 9
+    - *id002
+    - false
+    - !!binary |
+      AAAAAAAAJkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAACZAAAAAAAAAAAAAAAAAAAAkQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiQAAA
+      AAAAABhAAAAAAAAAKkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA
+      AAAACEAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAEEAAAAAAAAAiQAAAAAAAAAAAAAAAAAAAKkAAAAAA
+      AAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiQAAAAAAA
+      ACRAAAAAAAAAAAAAAAAAAAAUQAAAAAAAACZAAAAAAAAAIkAAAAAAAAAUQAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAABRAAAAAAAAACEAAAAAAAAAIQAAAAAAAAAAAAAAAAAAAHEAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACxAAAAAAAAAJEAAAAAAAAAsQAAAAAAAAAAA
+      AAAAAAAALEAAAAAAAAAAAAAAAAAAACxAAAAAAAAALEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAALEAAAAAAAAAUQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAqQAAA
+      AAAAAAAA
+  graph_id: 77010
+  greedy_match: null
+  gurobi_match: null
+  left_dmds: !!python/object/apply:numpy._core.multiarray._reconstruct
+    args:
+    - *id001
+    - !!python/tuple
+      - 0
+    - !!binary |
+      Yg==
+    state: !!python/tuple
+    - 1
+    - !!python/tuple
+      - 8
+    - *id003
+    - false
+    - !!binary |
+      KgAAAAAAAAAsAAAAAAAAAD8AAAAAAAAALgAAAAAAAAAIAAAAAAAAAEQAAAAAAAAACQAAAAAAAAAP
+      AAAAAAAAAA==
+  n_edges: 0
+  n_left_dmds: 8
+  n_right_caps: 9
+  node_adj: !!python/object/apply:numpy._core.multiarray._reconstruct
+    args:
+    - *id001
+    - !!python/tuple
+      - 0
+    - !!binary |
+      Yg==
+    state: !!python/tuple
+    - 1
+    - !!python/tuple
+      - 8
+      - 9
+    - *id002
+    - false
+    - !!binary |
+      AAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAA
+      AAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAAAAAAAAAA
+      AAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAA8D8AAAAA
+      AAAAAAAAAAAAAPA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAAAAAA
+      APA/AAAAAAAAAAAAAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAA8D8AAAAAAAAA
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAAAA
+      AAAAAAAA8D8AAAAAAAAAAAAAAAAAAPA/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8A
+      AAAAAAAAAAAAAAAAAAAAAAAAAAAA8D8AAAAAAADwPwAAAAAAAAAAAAAAAAAAAAAAAAAAAADwPwAA
+      AAAAAAAA
+  opt_match: null
+  right_caps: !!python/object/apply:numpy._core.multiarray._reconstruct
+    args:
+    - *id001
+    - !!python/tuple
+      - 0
+    - !!binary |
+      Yg==
+    state: !!python/tuple
+    - 1
+    - !!python/tuple
+      - 9
+    - *id003
+    - false
+    - !!binary |
+      EwAAAAAAAAASAAAAAAAAABYAAAAAAAAAFgAAAAAAAAASAAAAAAAAABIAAAAAAAAAFAAAAAAAAAAS
+      AAAAAAAAABMAAAAAAAAA

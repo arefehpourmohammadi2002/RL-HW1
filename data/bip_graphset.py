@@ -51,20 +51,20 @@ class BipGraphSet:
         self.dmd_range = self.cnf.get("dmd_range")
         if self.dmd_range is None:
             self.dmd_range = [
-                np.random.logistic(loc=29, scale=9, a_min=1, a_max=None), 
-                np.random.logistic(loc=100, scale=15,  a_min=1, a_max=None)]
+                int(np.clip(np.random.logistic(loc=29, scale=9), a_min=1, a_max=None)), 
+                int(np.clip(np.random.logistic(loc=100, scale=15),  a_min=1, a_max=None))]
         
         self.cap_range = self.cnf.get("cap_range")
         if self.cap_range is None:
             self.cap_range = [
-                np.random.logistic(loc=30, scale=10, a_min=1, a_max=None), 
-                np.random.logistic(loc=30, scale=10, a_min=1, a_max=None)]
+                int(np.clip(np.random.logistic(loc=3, scale=1), a_min=1, a_max=None)), 
+                int(np.clip(np.random.logistic(loc=30, scale=10), a_min=1, a_max=None))]
         
         self.weight_range = self.cnf.get("weight_range")
         if self.weight_range is None:
             self.weight_range = [
-                np.random.randint(2, 5),
-                np.random.randint(10, 20)]
+                int(np.clip(np.random.randint(2, 5), a_min=1, a_max=None)),
+                int(np.clip(np.random.randint(10, 20), a_min=1, a_max=None))]
         
         self.conn_prob = self.cnf.get("conn_prob")
         if self.conn_prob is None:
@@ -73,61 +73,67 @@ class BipGraphSet:
     def change_cnf_file(self, answer):
         
         with open(self.cfg_file, "w") as file:
+            print("HHHER")
             if answer == "Y":
 
-                what_change = input("what do you wanna change")
+                what_change = input("what do you wanna change ")
 
                 if what_change == "n_graphs":
-                    self.n_graphs = input("Enter number of graphs")
+                    self.n_graphs = int(np.clip(int(input("Enter number of graphs ")), a_min=1, a_max=None))
                     
 
                 if what_change == "n_nodes":
-                    self.n_nodes[0] = input("Enter number of left nodes")
-                    self.n_nodes[1] = input("Enter number of right nodes")
+                    self.n_nodes[0] = int(np.clip(int(input("Enter number of left nodes ")), a_min=1, a_max=None))
+                    self.n_nodes[1] = int(np.clip(int(input("Enter number of right nodes ")), a_min=1, a_max=None))
                     
                 
                 if what_change == "dmd_range":
-                    self.dmd_range[0] = input("Enter minimum demand")
-                    self.dmd_range[1] = input("Enter maximum demand")
+                    self.dmd_range[0] = int(np.clip(int(input("Enter minimum demand ")), a_min=1, a_max=None))
+                    self.dmd_range[1] = int(np.clip(int(input("Enter maximum demand ")), a_min=1, a_max=None))
                     
 
                 if what_change == "cap_range":
-                    self.cap_range[0] = input("Enter minimum capacity")
-                    self.cap_range[1] = input("Enter maximum capacity")
+                    self.cap_range[0] = int(np.clip(int(input("Enter minimum capacity ")), a_min=1, a_max=None))
+                    self.cap_range[1] = int(np.clip(int(input("Enter maximum capacity ")), a_min=1, a_max=None))
                 
                 if what_change == "weight_range":
-                    self.weight_range[0] = input("Enter minimum edge weight")
-                    self.weight_range[1] = input("Enter maximum edge weight")
+                    self.weight_range[0] = int(np.clip(int(input("Enter minimum edge weight ")), a_min=1, a_max=None))
+                    self.weight_range[1] = int(np.clip(int(input("Enter maximum edge weight ")), a_min=1, a_max=None))
                 
                 if what_change == "conn_prob":
-                    self.conn_prob = input("Enter connection probability")
+                    self.conn_prob = float(np.clip(float(input("Enter connection probability ")), a_min=0, a_max=None))
+                
+                else: 
+                    print("you must choose one of the following:" \
+                        "conn_prob, cap_range, weight_range, dmd_range, n_nodes, n_graphs")
             
             else:
+                print("HERE!")
                 feature = np.random.randint(0, 6)
                 if feature == 0:
-                    self.n_graphs = np.random.randint(1, 10)
+                    self.n_graphs = int(np.random.randint(1, 10))
 
                 if feature == 1:
-                    self.n_nodes = [int(np.random.normal(loc=10, scale=3, a_min=1, a_max=None)), 
-                                    int(np.random.normal(loc=10, scale=3, a_min=1, a_max=None))]
+                    self.n_nodes = [int(np.clip(int(np.random.normal(loc=10, scale=3)), a_min=1, a_max=None)), 
+                                    int(np.clip(int(np.random.normal(loc=10, scale=3)), a_min=1, a_max=None))]
 
                 if feature == 2:
                     self.dmd_range = [
-                    np.random.logistic(loc=29, scale=9, a_min=1, a_max=None), 
-                    np.random.logistic(loc=100, scale=15, a_min=1, a_max=None)]
+                    int(np.clip(np.random.logistic(loc=29, scale=9), a_min=1, a_max=None)), 
+                    int(np.clip(np.random.logistic(loc=100, scale=15), a_min=1, a_max=None))]
 
                 if feature == 3:
                     self.cap_range = [
-                    np.random.logistic(loc=30, scale=10, a_min=1, a_max=None), 
-                    np.random.logistic(loc=30, scale=10, a_min=1, a_max=None)]
+                    int(np.clip(np.random.logistic(loc=3, scale=10), a_min=1, a_max=None)), 
+                    int(np.clip(np.random.logistic(loc=30, scale=10), a_min=1, a_max=None))]
 
                 if feature == 4:
                     self.weight_range = [
-                    np.random.randint(2, 5),
-                    np.random.randint(10, 20)]
+                    int(np.clip(np.random.randint(2, 5), a_min=1, a_max=None)),
+                    int(np.clip(np.random.randint(10, 20), a_min=1, a_max=None))]
                 
                 if feature == 5:
-                    self.conn_prob = np.random.randint(1, 100) // 100 
+                    self.conn_prob = float(np.random.randint(1, 100) // 100)
             
             self.cnf["n_graphs"] = self.n_graphs
             self.cnf["n_nodes"] = self.n_nodes
@@ -147,16 +153,17 @@ class BipGraphSet:
             node_adj (Numpy array of shape [n_left_dmds, n_right_caps]): Adjacency matrix between left and right nodes.
             edge_weights (Numpy array of shape [n_left_dmds, n_right_caps]): Weight matrix for edges between left and right nodes.
         """
-        if os.path.exists(self.graph_set_file[self.which_format]):
+        if os.path.exists(self.cfg_file):
             answer  = "N"
             if ask_update:
-                answer = input("Do you wanna update the configuration file? Y/N")
+                answer = input("Do you wanna update the configuration file? Y/N ")
 
             if answer == "Y" or update_default:
                 self.change_cnf_file(answer)
         
         file_mode = 'wb' if self.which_format == 0 else 'w'
         with open(self.graph_set_file[self.which_format], file_mode) as file:
+            
             for _ in range(self.n_graphs):
                 self.n_nodes = [int(np.clip(np.random.normal(loc=self.n_nodes[0], scale=0.5), a_min=1, a_max=None)),
                                 int(np.clip(np.random.normal(loc=self.n_nodes[1], scale=0.5), a_min=1, a_max=None))]
@@ -168,6 +175,7 @@ class BipGraphSet:
                     self.cap_range[0], self.cap_range[1], size = self.n_nodes[1])
 
                 node_adj = np.zeros((self.n_nodes[0], self.n_nodes[1]))
+
                 for i in range(self.n_nodes[0]):
                     for j in range(self.n_nodes[1]):
                         chance = np.random.randint(0,100) / 100
